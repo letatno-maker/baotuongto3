@@ -772,7 +772,7 @@ let LOC=[], afil="all", lbI=-1;
    Điền cloud + preset để MỌI người mở trang đều đăng được và xem chung được.
    Để trống thì album chạy như cũ: ảnh/video chỉ lưu trên máy của mỗi người.
    cloud  = "Cloud name" trong Cloudinary;  preset = tên "Upload preset" kiểu Unsigned. */
-const SHARE = { cloud: "", preset: "", tag: "to3-album" };
+const SHARE = { cloud: "yu3v8rnh", preset: "to3_album", tag: "to3-album" };
 const SHARED = [SHARE.cloud, SHARE.preset, SHARE.tag].every(v => /^[\w-]+$/.test(v));
 let REM = [], remAt = 0, statT = 0;
 function setStat(msg, err){ const st = $("#astat"); if(!st) return; st.textContent = msg || ""; st.hidden = !msg; st.classList.toggle("err", !!err); clearTimeout(statT); if(msg && !err && !/…/.test(msg)) statT = setTimeout(() => setStat(""), 7000); }
